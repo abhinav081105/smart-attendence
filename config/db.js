@@ -3,7 +3,7 @@ const dotenv = require('dotenv');
 
 dotenv.config();
 
-console.log('DB_URI:', process.env.DB_URI); // Verify the DB_URI
+console.log('DB_URI:', process.env.DB_URI); 
 
 const dbUri = process.env.DB_URI;
 
